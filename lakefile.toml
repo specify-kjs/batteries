@@ -8,6 +8,7 @@ linter.missingDocs = true
 
 [[lean_lib]]
 name = "Batteries"
+moreLinkArgs = ["-Wl,-install_name,@rpath/specify-module.dylib"]
 
 [[lean_lib]]
 name = "BatteriesTest"
